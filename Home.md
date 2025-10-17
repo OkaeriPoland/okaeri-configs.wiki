@@ -81,6 +81,7 @@ config.save();
 - **[Advanced Topics](Advanced-Topics)** - Custom serializers, transformers, post-processing
 
 ### Help & Reference
+- **[Using Lombok](Using-Lombok)** - Reduce boilerplate with Project Lombok
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 - **[Examples & Recipes](Examples-and-Recipes)** - Real-world usage patterns
 
@@ -98,14 +99,14 @@ config.save();
 <dependency>
     <groupId>eu.okaeri</groupId>
     <artifactId>okaeri-configs-yaml-snakeyaml</artifactId>
-    <version>5.0.13</version>
+    <version>{VERSION}</version>
 </dependency>
 ```
 
 **Gradle (Kotlin DSL):**
 ```kotlin
 maven("https://storehouse.okaeri.eu/repository/maven-public/")
-implementation("eu.okaeri:okaeri-configs-yaml-snakeyaml:5.0.13")
+implementation("eu.okaeri:okaeri-configs-yaml-snakeyaml:{VERSION}")
 ```
 
 See **[Getting Started](Getting-Started)** for detailed installation instructions.
@@ -131,7 +132,7 @@ See **[Getting Started](Getting-Started)** for detailed installation instruction
 Found an error or want to improve the documentation?
 
 1. Visit the [GitHub repository](https://github.com/OkaeriPoland/okaeri-configs)
-2. Navigate to the `wiki/` directory
+2. Navigate to the `.wiki/` directory
 3. Submit a pull request with your improvements
 
 ---
